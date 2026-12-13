@@ -35,7 +35,7 @@ export function About() {
     <section id="about" className="border-t border-line py-20 md:py-28">
       <div className="container-page">
         <SectionHeading index="03" label="About">
-          An engineer who likes the <em>building</em> and the <em>explaining</em>.
+          About me.
         </SectionHeading>
 
         <div className="mt-12 grid gap-x-12 gap-y-12 lg:grid-cols-12">
