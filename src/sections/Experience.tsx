@@ -249,7 +249,7 @@ export function Experience() {
           label="Experience"
           lede="I build AI products on an early-stage team at UC Irvine's startup incubator. Earlier roles in teaching, tutoring, and client sales are below."
         >
-          AI systems I build, <em>measure</em>, and improve.
+          What I'm working on now.
         </SectionHeading>
 
         <div className="mt-12">
