@@ -15,11 +15,11 @@ export const beall = {
     'I build a client-facing AI avatar platform from the ground up: the full stack on AWS, RAG retrieval, LLM orchestration, and a safety layer. I work directly with clients to turn requirements into shipped features.',
   /** Always visible on the home page, so a recruiter sees the scope without opening any tab. */
   highlights: [
-    'Own the full stack across TypeScript, React, and AWS (S3, EC2, DynamoDB, Cognito).',
-    'RAG retrieval over a Neo4j knowledge graph, prompt pipelines on the Claude API, and an S3 ingestion pipeline with OCR.',
-    'Rebuilt the safety and orchestration layer from a design doc: rules for clear cases, parallel model checks for the rest.',
-    'Built a hybrid context-compaction pipeline: deterministic trimming plus incremental LLM summarization.',
-    'Run LLM-as-judge evals, ablations, and load tests, and work with clients as the technical liaison.',
+    'I own the full stack across TypeScript, React, and AWS (S3, EC2, DynamoDB, Cognito).',
+    'I work on RAG retrieval over a Neo4j knowledge graph, prompt pipelines on the Claude API, and an S3 ingestion pipeline with OCR.',
+    'I rebuilt the safety and orchestration layer from a design doc: rules for clear cases, parallel model checks for the rest.',
+    'I built a hybrid context-compaction pipeline: deterministic trimming plus incremental LLM summarization.',
+    'I run LLM-as-judge evals, ablations, and load tests, and work with clients as the technical liaison.',
   ],
   metrics: [
     {
