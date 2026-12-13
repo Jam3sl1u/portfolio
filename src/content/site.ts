@@ -16,7 +16,7 @@ export const site = {
     accent: 'production AI systems.',
   },
   intro:
-    "I'm a Computer Science student at UC Irvine and a software engineer at UCI Beall Applied Innovation. I build full-stack AI applications with TypeScript, React, and AWS, with experience in RAG, LLM orchestration, and performance optimization.",
+    'I work at UCI Beall Applied Innovation, where I build a client-facing AI avatar platform: the full stack in TypeScript, React, and AWS, plus RAG, LLM orchestration, and performance work.',
   /** Hero proof points. Qualifiers matter: these are benchmark results, not production-wide claims. */
   proof: [
     { value: '74%', label: 'fewer context tokens', qualifier: '40-turn compaction benchmark' },
@@ -73,7 +73,7 @@ export function resumeLink():
 
 export const about = {
   lead: [
-    "I'm James, a Computer Science student at UC Irvine with a minor in Informatics and a specialization in Systems and Software.",
+    "I'm a Computer Science student at UC Irvine, with a minor in Informatics and a specialization in Systems and Software.",
     'I graduate in June 2027.',
   ],
   paragraphs: [
@@ -82,7 +82,7 @@ export const about = {
     'Before this, I taught Python at Integem, tutored UCI lab courses, and spent two years in campus sales, negotiating pricing and design and bringing in more than $35,000 from more than 25 clients. That mix of building and explaining is the work I like most.',
   ],
   belief:
-    'I want to build AI that augments human productivity: tools that help people do their best work, not systems that replace or get in the way of human labor.',
+    'I like AI work where the model handles the tedious part and a person still makes the call.',
   facts: [
     { label: 'Degree', value: 'B.S. Computer Science' },
     { label: 'Minor', value: 'Informatics' },
@@ -108,26 +108,26 @@ export const education = {
 
 export const leadership = {
   philosophy:
-    "I think of good leadership as oversight, not over-management. I try to instill trust and real responsibility in a team, give people ownership over their roles and their output, offer guidance when it's needed, and lead by example.",
+    "Most of what I know about leading comes from specific weeks: writing the safety-layer design doc before building it, getting stuck on Docker and asking a contractor for help, and rebuilding a meeting plan on a day's notice.",
   practices: [
     {
       title: 'Ownership',
-      short: 'Wrote the safety-layer design doc, then built it. Fixed a buggy settings experience I noticed myself.',
+      short: 'I wrote the safety-layer design doc, then built it. I also fixed a buggy settings experience I noticed myself.',
       body: 'At Beall, I take ownership without waiting to be asked: I wrote a design doc for the safety-layer redesign, then built it, and I fixed a buggy companion settings experience after I noticed the gap myself.',
     },
     {
       title: 'Communication',
-      short: 'Work across an international intern and contractor team, and translate between groups when discussions stall.',
+      short: 'I work across an international intern and contractor team, and I translate between groups when discussions stall.',
       body: 'I work across an international intern and contractor team, and I have stepped in to translate between groups when a product discussion was stalling.',
     },
     {
       title: 'Asking early',
-      short: 'Get unstuck early: a contractor helped me set up Docker, and I now ask sooner on unfamiliar tools.',
+      short: 'I got stuck on Docker early on, asked a contractor for help, and now ask sooner on unfamiliar tools.',
       body: 'I ask for help earlier rather than later. Early in the Beall role, I got stuck setting up Docker for the first time, reached out to a contractor, and got the environment running. That experience changed how I handle unfamiliar tools.',
     },
     {
       title: 'Teaching',
-      short: 'Taught Python and AI/AR tools at Integem, tutored UCI lab students, and explain AI settings to non-technical clients.',
+      short: 'I taught Python and AI/AR tools at Integem, tutored UCI lab students, and explain AI settings to non-technical clients.',
       body: 'I like teaching. I have taught Python and AI/AR tools at Integem, tutored UCI lab students, and explained AI product settings to non-technical clients.',
     },
   ],
@@ -165,6 +165,6 @@ export const lookingFor = {
 } as const
 
 export const contact = {
-  headline: { plain: 'Have something interesting in mind?', accent: "Let's build it." },
-  body: "If you're hiring for a 2027 new-grad software role, or you just want to talk about a product you're building, I'd be glad to hear from you.",
+  headline: { plain: 'Hiring for 2027?', accent: 'Send me an email.' },
+  body: "If you're hiring for a 2027 new-grad software role, or want to talk about something you're building, email is the best way to reach me.",
 } as const
