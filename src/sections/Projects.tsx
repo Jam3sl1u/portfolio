@@ -12,9 +12,9 @@ export function Projects() {
         <SectionHeading
           index="02"
           label="Featured projects"
-          lede="Three projects, from a bot that runs every week to a model I measured until I knew exactly where it breaks."
+          lede="Three projects: a Discord bot that runs every week, a scheduling app for worship teams, and a calendar model I tested field by field."
         >
-          Things I built, and what I <em>learned</em> measuring them.
+          Things I've built.
         </SectionHeading>
 
         <div className="mt-16 space-y-24 md:space-y-32">
