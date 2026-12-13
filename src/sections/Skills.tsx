@@ -25,7 +25,7 @@ export function Skills() {
     <section id="skills" className="border-t border-line py-20 md:py-28">
       <div className="container-page">
         <SectionHeading index="04" label="Technical skills">
-          The tools I <em>reach for</em>.
+          Tools I use.
         </SectionHeading>
 
         <Reveal className="mt-16 grid gap-x-12 gap-y-8 lg:grid-cols-12">
